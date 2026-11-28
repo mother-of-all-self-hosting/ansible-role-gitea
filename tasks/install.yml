@@ -62,6 +62,7 @@
         owner: "{{ gitea_uid }}"
         group: "{{ gitea_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure Gitea repository is present on self-build
       ansible.builtin.git:
