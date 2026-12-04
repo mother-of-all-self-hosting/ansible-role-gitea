@@ -43,6 +43,7 @@ gitea_container_image_self_build_name: "go-gitea/gitea:{{ gitea_container_image_
 gitea_container_image_self_build_repo: "https://github.com/go-gitea/gitea.git"
 gitea_container_image_self_build_repo_version: "{{ 'v' + gitea_version if gitea_version != 'latest' else 'main' }}"
 gitea_container_image_self_build_src_files_path: "{{ gitea_base_path }}/docker-src"
+gitea_container_image_self_build_repo_dockerfile: Dockerfile.rootless
 
 # The base container network. It will be auto-created by this role if it doesn't exist already.
 gitea_container_network: "{{ gitea_identifier }}"

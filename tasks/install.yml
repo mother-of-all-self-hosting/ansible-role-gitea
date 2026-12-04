@@ -80,7 +80,7 @@
     - name: Ensure Gitea container image is built
       community.docker.docker_image_build:
         name: "{{ gitea_container_image_self_build_name }}"
-        dockerfile: Dockerfile
+        dockerfile: "{{ gitea_container_image_self_build_repo_dockerfile }}"
         path: "{{ gitea_container_image_self_build_src_files_path }}"
         pull: true
         rebuild: "{{ 'always' if gitea_git_pull_results.changed | bool else 'never' }}"
