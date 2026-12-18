@@ -14,6 +14,15 @@
   with_items:
     - "{{ gitea_base_path }}"
     - "{{ gitea_data_path }}"
+
+- name: Ensure Gitea config path exists
+  ansible.builtin.file:
+    path: "{{ item }}"
+    state: directory
+    mode: "0700"
+    owner: "{{ gitea_uid }}"
+    group: "{{ gitea_gid }}"
+  with_items:
     - "{{ gitea_config_path }}"
 
 - name: Ensure Gitea support files installed
