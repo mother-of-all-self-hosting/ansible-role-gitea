@@ -124,8 +124,8 @@ gitea_container_labels_traefik_tcp_entrypoints: ssh-gitea
 
 # Controls whether a compression middleware will be injected into the middlewares list.
 # This compression middleware is supposed to be defined elsewhere (using labels or a File provider, etc.) and is merely referenced by this router.
-gitea_container_labels_traefik_compression_middleware_enabled: false
-gitea_container_labels_traefik_compression_middleware_name: ""
+gitea_container_labels_traefik_middleware_compression_enabled: false
+gitea_container_labels_traefik_middleware_compression_name: ""
 
 # Controls which additional headers to attach to all HTTP requests.
 # To add your own custom request headers, use `gitea_container_labels_traefik_additional_request_headers_custom`
